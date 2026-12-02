@@ -1,0 +1,24 @@
+[{"stream_name":"stderr","time":10.924103152,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.924262344,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.924271052,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.924275769,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.817669467,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.81771466,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.817720662,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.81772503,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.984962622,"data":"Reading /kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":14.420239657,"data":"V9: 141,392; 1,000 independently replayed programs\n"}
+,{"stream_name":"stdout","time":14.420286672,"data":"Public Merge V30: 141,360; 1,000 independently replayed programs\n"}
+,{"stream_name":"stdout","time":14.814934286,"data":"Scaffold Exchange: 141,339; 1,000 independently replayed programs\n"}
+,{"stream_name":"stdout","time":14.96980656,"data":"/kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":15.06631254,"data":"Offline source files: ['audit_notebook_programs.py', 'audit_public_notebooks.py', 'benchmark_scaffold_exchange.py', 'build_scaffold_notebook.py', 'elf_congruence_generated.cpp', 'elf_global_schedule.cpp', 'elf_scaffold_exchange.cpp', 'elf_shared_synthesis.cpp', 'elf_target_blocks.cpp', 'elf_window.cpp', 'global_recipes.py', 'package_portfolio.py', 'santa_factor64.h', 'santa_optimality.py', 'scaffold_lazy_extract.py', 'test_scaffold_exchange.py']\n"}
+,{"stream_name":"stdout","time":15.066368023,"data":"Separate public and local gains: 32 21\n"}
+,{"stream_name":"stderr","time":18.671341389,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18.671403277,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18.901031797,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18.901072752,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19.955475566,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":20.069348249,"data":"[NbConvertApp] Writing 703910 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23.782772864000002,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":24.943076764,"data":"[NbConvertApp] Writing 1250916 bytes to __results__.html\n"}
+]

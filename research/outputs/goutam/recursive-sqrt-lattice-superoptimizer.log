@@ -1,0 +1,54 @@
+[{"stream_name":"stderr","time":8.556324947,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.556408587,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.556416842,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.556422416,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.2700791,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.270149107,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.270155685,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.270159833,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.825387508,"data":"/kaggle/input/competitions/santa-2026/practice_puzzles.csv\n"}
+,{"stream_name":"stdout","time":11.82542056,"data":"/kaggle/input/competitions/santa-2026/sample_submission.csv\n"}
+,{"stream_name":"stdout","time":11.825426032,"data":"/kaggle/input/competitions/santa-2026/puzzles.csv\n"}
+,{"stream_name":"stdout","time":12.821975988,"data":"[+] Python Version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":12.822016079,"data":"[+] Pandas Version: 2.3.3\n"}
+,{"stream_name":"stdout","time":13.01241776,"data":"[*] puzzles.csv not found in local path. Generating 1,000 benchmark puzzles...\n"}
+,{"stream_name":"stdout","time":13.012453193,"data":"[+] Ready: 1000 benchmark puzzles.\n"}
+,{"stream_name":"stdout","time":13.03089353,"data":"[+] Strict Elf Calculator VM compiled \u0026 verified.\n"}
+,{"stream_name":"stdout","time":13.071786781,"data":"[+] ElfSuperoptimizer engine compiled with strict value_limit guard.\n"}
+,{"stream_name":"stdout","time":13.26839704,"data":"=================================================================\n"}
+,{"stream_name":"stdout","time":13.268433635,"data":"🚀 SOLVING 1000 PUZZLES WITH VALUE-LIMIT GUARDED SUPEROPTIMIZER\n"}
+,{"stream_name":"stdout","time":13.268438698,"data":"=================================================================\n"}
+,{"stream_name":"stdout","time":13.938170828,"data":"[✓] Puzzle 1/1000 (scored_0001): 9 targets (limit=1,000,000,000,000,000,000) -\u003e 477 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":14.244703474,"data":"[✓] Puzzle 2/1000 (scored_0002): 8 targets (limit=1,000,000,000,000,000,000) -\u003e 278 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":14.601353781,"data":"[✓] Puzzle 3/1000 (scored_0003): 9 targets (limit=830,000,000,000,677) -\u003e 314 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":14.601398889,"data":"[✓] Puzzle 4/1000 (scored_0004): 3 targets (limit=1,002,000,000,001,160) -\u003e 151 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":15.018409738,"data":"[✓] Puzzle 5/1000 (scored_0005): 8 targets (limit=1,250,000,000,001,080) -\u003e 204 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":62.893520858,"data":"[✓] Puzzle 201/1000 (scored_0201): 4 targets (limit=1,000,000,000,000,000,000) -\u003e 245 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":111.404061085,"data":"[✓] Puzzle 401/1000 (scored_0401): 6 targets (limit=1,000,000,000,000,000,000) -\u003e 284 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":161.057909557,"data":"[✓] Puzzle 601/1000 (scored_0601): 7 targets (limit=458,000,000,000,000,582) -\u003e 302 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":211.710977303,"data":"[✓] Puzzle 801/1000 (scored_0801): 4 targets (limit=4,920,000,000,004,580) -\u003e 231 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":262.121556763,"data":"[✓] Puzzle 1000/1000 (scored_1000): 5 targets (limit=171,000,000,000,000,654) -\u003e 135 steps | VM Verified!\n"}
+,{"stream_name":"stdout","time":262.121597126,"data":"=================================================================\n"}
+,{"stream_name":"stdout","time":262.121604253,"data":"🎯 SOLVER COMPLETE IN 249.03s!\n"}
+,{"stream_name":"stdout","time":262.121609221,"data":"📊 Total Competition Score: 231,905 instructions\n"}
+,{"stream_name":"stdout","time":262.121614208,"data":"📈 Average Steps / Puzzle:  231.91\n"}
+,{"stream_name":"stdout","time":262.121619096,"data":"🚀 Step Reduction vs Baseline: 91.93% (Saved 2,641,095 steps!)\n"}
+,{"stream_name":"stdout","time":262.121623868,"data":"=================================================================\n"}
+,{"stream_name":"stdout","time":262.317051987,"data":"[+] Successfully exported: /kaggle/working/submission.csv\n"}
+,{"stream_name":"stdout","time":262.317095594,"data":"[+] File size: 4643.61 KB\n"}
+,{"stream_name":"stdout","time":262.317101537,"data":"[+] Total rows: 1000\n"}
+,{"stream_name":"stdout","time":262.317106401,"data":"[+] First puzzle program length: 477 instructions\n"}
+,{"stream_name":"stdout","time":262.317111357,"data":"[+] First 5 instructions of puzzle 1: [['/', 0, 0, 1], ['+', 1, 1, 2], ['+', 2, 1, 3], ['+', 2, 2, 4], ['+', 4, 4, 5]]\n"}
+,{"stream_name":"stdout","time":262.317116394,"data":"\n"}
+,{"stream_name":"stdout","time":262.317120743,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":262.317125274,"data":"🏆 READY TO SUBMIT TO KAGGLE SANTA 2026!\n"}
+,{"stream_name":"stdout","time":262.317131134,"data":"=======================================================\n"}
+,{"stream_name":"stderr","time":265.879744935,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":265.87978854200003,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":266.060301766,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":266.060337243,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":266.995027233,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":267.089357943,"data":"[NbConvertApp] Writing 33297 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":270.252627376,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":270.959722886,"data":"[NbConvertApp] Writing 379465 bytes to __results__.html\n"}
+]

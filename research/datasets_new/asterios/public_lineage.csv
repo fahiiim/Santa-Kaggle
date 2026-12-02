@@ -1,0 +1,324 @@
+utc,score,author,work,note
+2026-11-18 00:00,1490379,Kaggle,sample_submission.csv,baseline programs supplied with the data
+2026-11-18 03:05,191867,Tony Li,Elf Calculator With Register Reuse,backward beam over a two-step dictionary + register reuse
+2026-11-18 16:42,142940,konbu17,Santa 2026: Wider Dictionary + Portfolio,"wider dictionary, 50-setting portfolio, register-aware planner, re-allocation (~1100 CPU-hours)"
+2026-11-18 17:18,142856,Elias T.-H. Shieh,Verified Best Programs,"Mizero Lucky Gall's peephole pass, more beam settings, allocator restarts"
+2026-11-18 19:52,141376,Sargis Khachatryan,Elf Calc | Cross-Trace MILP + Arithmetic Cuts,cross-trace MILP recipe selection
+2026-11-18 19:55,141369,Nilanjan_Saha123,Best-of-Public Elf Optimizer,"graph rewrites, exact MILP, window optimizer, suffix target rebuilder"
+2026-11-18 21:46,141363,Angel Jacinto Sanchez Ruiz,Public Merge,per-puzzle merge of public files
+2026-11-18 22:16,141361,Nilanjan_Saha123,Best-of-Public Elf Optimizer,re-run on the newer public files
+2026-11-18 22:53,141339,Atakan Aldemir,Joint Recipes for Large Puzzles,"scaffold exchange: cut a shared helper with all its consumers, re-price jointly"
+2026-11-18 23:36,141336,Roman Rozen,Santa 2026 | IceFire Strong Start,strong-start portfolio
+2026-11-18 23:36,141333,Ertugrul Ozer,Santa 2026 | Deep Cone & Joint Scaffold Optimizer,deep cones + joint scaffold optimizer
+2026-11-19 00:00,141330,Asterios Panoras,this notebook (v6),per-puzzle merge of all public programs
+2026-11-19 01:00,141329,Asterios Panoras,this notebook (v8),merge + our helper-group joint rebuild (scored_0744 -1)
+2026-11-19 00:34,141312,Ertugrul Ozer,Santa 2026 | Starter Notebook!,starter + merged programs
+2026-11-19 00:36,141309,Roman Rozen,Santa 2026 | IceFire Strong Start,strong-start portfolio (new version)
+2026-11-19 01:00,141308,Asterios Panoras,this notebook (v11),merge + scored_0590 -1 (graph passes re-run)
+2026-11-19 05:26,139089,suka,"Santa 2026 | 139,089 Verified Portfolio","own search runs, many started from public programs (576 puzzles)"
+2026-11-19 09:05,138485,Bikram Basnet,Santa 2026 Arithmetic Graph Rewrites,"graph rewrites, dependency reversal, randomized search + joint recipe selection"
+2026-11-19 09:33,138460,Pratham Jain,Santa 2026 | Exact Portfolio Frontier,union + depth-5 chain search + MILP/CP-SAT
+2026-11-19 09:37,138456,Roman Rozen,Santa 2026 | IceFire Strong Start,CP-SAT recombination + register re-allocation
+2026-11-19 11:00,138456,Asterios Panoras,this notebook (v14),per-puzzle merge of all public programs
+2026-11-19 11:04,138440,Mizero Lucky Gall,Elf Calculator | Best-of-Public Merge + Polish,merge + window/suffix polish
+2026-11-19 12:10,138410,Asterios Panoras,this notebook (v16),merge + Atakan Aldemir's multiplier-frontier optimizer on every puzzle (-30)
+2026-11-19 12:11,138385,Atakan Aldemir,Santa 2026 | Joint Recipes for Large Puzzles,multiplier frontier on more puzzles
+2026-11-19 12:40,138370,Asterios Panoras,this notebook (v19),merge + Atakan optimizer re-run on 5 puzzles (-7)
+2026-11-19 13:15,138382,Atakan Aldemir,Santa 2026 | Joint Recipes for Large Puzzles,"multiplier frontier, newer version"
+2026-11-19 13:30,138365,Asterios Panoras,this notebook (v21),merge + Atakan optimizer re-run on 2 puzzles (-2)
+2026-11-19 13:13,138358,Kozykorpesh,Santa LB [138358],newer public version
+2026-11-19 13:26,138356,Asterios Panoras,this notebook,public merge
+2026-11-19 13:31,138349,Ángel Jacinto Sánchez Ruiz,Public Merge,newer public version
+2026-11-19 13:38,138346,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 13:42,138289,Mizero Lucky Gall,Elf Calculator | Best-of-Public Merge + Polish,newer public version
+2026-11-19 13:49,138287,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 14:00,138277,Aman Atar,"Santa 2026: Fast Validator, EDA & SOTA Baseline",newer public version
+2026-11-19 14:04,138275,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 14:14,138218,Mizero Lucky Gall,Elf Calculator | Best-of-Public Merge + Polish,newer public version
+2026-11-19 14:19,138216,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 14:26,138216,Aman Atar,"Santa 2026: Fast Validator, EDA & SOTA Baseline",newer public version
+2026-11-19 14:34,138214,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 14:46,138208,Aman Atar,"Santa 2026: Fast Validator, EDA & SOTA Baseline",newer public version
+2026-11-19 14:48,138206,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 14:59,138206,Ángel Jacinto Sánchez Ruiz,Public Merge,newer public version
+2026-11-19 15:02,138204,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 15:08,138200,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 15:17,138198,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 15:31,138197,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 15:33,138195,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 15:37,138188,prvsiyan,Santa is not happy,newer public version
+2026-11-19 15:47,138186,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 15:50,138178,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 15:51,138176,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 15:53,138172,prvsiyan,Santa is not happy,newer public version
+2026-11-19 15:56,138169,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 16:11,138160,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 16:20,138158,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 16:22,138082,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 16:24,138080,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 16:33,138053,Mizero Lucky Gall,Elf Calculator | Best-of-Public Merge + Polish,newer public version
+2026-11-19 16:39,138051,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 16:40,138033,Pratham Jain,Santa 2026 | Exact Portfolio Frontier [138033],newer public version
+2026-11-19 16:43,138030,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 16:45,138027,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 16:48,138025,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 16:57,137946,Pratham Jain,Santa 2026 | Exact Portfolio Frontier [137946],newer public version
+2026-11-19 17:03,137941,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 17:04,137935,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 17:07,137933,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 17:06,137929,Mizero Lucky Gall,Elf Calculator | Best-of-Public Merge + Polish,newer public version
+2026-11-19 17:11,137926,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 17:13,137923,Pratham Jain,Santa 2026 | Exact Portfolio Frontier [137923],newer public version
+2026-11-19 17:16,137921,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 17:17,137919,prvsiyan,Santa is not happy,newer public version
+2026-11-19 17:20,137917,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 17:32,137887,Pratham Jain,Santa 2026 | Exact Portfolio Frontier [137887],newer public version
+2026-11-19 17:34,137885,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 17:44,137874,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 17:48,137872,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 18:00,137866,Rishabh Bafna,Arithmetic DAG Synthesis and Register Allocation,newer public version
+2026-11-19 18:03,137864,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 18:13,137858,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 18:18,137856,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 18:20,137840,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 18:23,137838,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 18:24,137830,E-Max AI,Elf Calculator | Residual Cut Search,newer public version
+2026-11-19 18:27,137827,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 18:29,137809,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 18:32,137807,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 18:39,137795,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 18:42,137793,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 18:48,137784,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 18:57,137782,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 19:07,137770,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 19:12,137768,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 19:23,137759,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 19:26,137757,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 19:28,137746,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 19:31,137744,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 19:40,137722,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 19:46,137720,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 20:03,137719,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 20:11,137717,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 20:18,137713,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 20:26,137711,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 21:08,137708,Sargis Khachatryan,Elf Calc | Paired Helpers and Target Scheduling,newer public version
+2026-11-19 21:29,137706,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 21:36,137703,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 21:50,137701,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 21:59,136952,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 22:05,136950,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 22:06,136900,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 22:21,136897,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 22:34,136816,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 22:38,136813,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-19 22:40,136780,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 22:43,136777,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 22:42,136770,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 22:48,136767,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 22:58,136764,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 23:03,136762,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 23:05,136681,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 23:09,136678,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 23:08,136675,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 23:14,136673,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-19 23:17,136671,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 23:31,136669,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 23:42,136666,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-19 23:47,136664,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-19 23:46,136215,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-19 23:53,136213,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 00:03,136207,E-Max AI,Santa 2026 Public Frontier 136207,newer public version
+2026-11-20 00:09,136204,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 00:18,136198,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 00:25,136196,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 00:26,136192,E-Max AI,Santa 2026 Public Frontier 136192,newer public version
+2026-11-20 00:30,136190,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 00:31,136187,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 00:36,136185,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 00:32,136184,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 00:41,136181,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 00:52,136175,E-Max AI,Santa 2026 Public Frontier 136175,newer public version
+2026-11-20 00:56,136173,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 00:57,136114,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 01:01,136112,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 01:02,136106,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 01:06,136103,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 01:17,136100,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 01:22,136098,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 01:24,136093,Sung Heo,Analysis | Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 01:27,136091,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 01:30,136076,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 01:33,136072,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 01:31,136071,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 01:38,136069,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 01:39,136066,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 01:44,136064,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 01:48,136063,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 01:59,136061,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 02:09,136060,Aman Atar,"Santa 2026: Fast Validator, EDA & SOTA Baseline",newer public version
+2026-11-20 02:15,136058,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 02:16,136055,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 02:20,136053,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 02:31,135948,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 02:36,135946,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 02:38,135944,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 02:42,135942,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 02:44,135941,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 02:47,135939,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 02:55,135935,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 03:03,135933,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 03:11,135931,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 03:19,135929,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 03:31,135916,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 03:34,135913,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 03:40,135912,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 03:50,135909,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 03:49,135907,E-Max AI,"Santa 2026 | Public Frontier | LB 135,907",newer public version
+2026-11-20 03:55,135904,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 04:01,135902,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 04:11,135900,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 04:14,135899,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 04:17,135896,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 04:22,135895,E-Max AI,"Santa 2026 | Public Frontier | LB 135,895",newer public version
+2026-11-20 04:33,135891,Asterios Panoras,this notebook,public merge + 4 from Atakan optimizer re-run
+2026-11-20 04:43,135854,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 04:50,135851,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 05:01,135850,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 05:06,135848,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 05:26,135824,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 05:33,135819,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 05:32,135818,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 05:39,135816,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 05:48,135811,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 05:55,135809,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 06:00,135808,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 06:11,135806,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 06:40,135805,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 06:47,135803,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 06:49,135785,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 06:55,135782,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 07:28,135763,Sung Heo,Analysis | Santa 2026,newer public version
+2026-11-20 07:32,135761,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 08:01,135598,wang Jakie,Santa 2026 | Arithmetic Recipe Pool and MILP,newer public version
+2026-11-20 08:09,135596,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 08:29,135594,Bikram Basnet,Santa 2026 Arithmetic Graph Rewrites,newer public version
+2026-11-20 08:36,135592,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 08:31,135591,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 08:42,135589,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 08:48,135457,wang Jakie,Santa 2026 | Arithmetic Recipe Pool and MILP,newer public version
+2026-11-20 08:59,135451,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 09:00,135442,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 09:56,135440,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 09:54,134640,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 10:04,134638,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 10:14,134636,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 10:20,134634,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 10:38,134618,Mizero Lucky Gall,Elf Calculator | Best-of-Public Merge + Polish,newer public version
+2026-11-20 10:48,134616,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 10:50,134580,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 10:54,134578,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 10:56,134570,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 11:01,134568,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 11:02,134559,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 11:08,134556,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 11:09,134546,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 11:15,134542,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 11:27,134523,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 11:31,134519,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 11:33,134513,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 11:37,134508,Asterios Panoras,this notebook,public merge + 5 from Atakan optimizer re-run
+2026-11-20 11:46,134503,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 11:54,134501,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 12:03,134496,E-Max AI,"Santa 2026 | Public Frontier | Score 134,496",newer public version
+2026-11-20 12:12,134494,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 12:21,134487,E-Max AI,"Santa 2026 | Public Frontier | Score 134,487",newer public version
+2026-11-20 12:28,134485,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 12:36,134465,E-Max AI,"Santa 2026 | Public Frontier | Score 134,465",newer public version
+2026-11-20 12:45,134463,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 12:54,134461,E-Max AI,"Santa 2026 | Public Frontier | Score 134,461",newer public version
+2026-11-20 13:03,134459,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 13:15,134439,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 13:20,134437,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 13:33,134325,Ertuğrul Özer,Santa 2026 | Starter Notebook!,newer public version
+2026-11-20 13:38,134322,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 13:44,134318,E-Max AI,"Santa 2026 | Public Frontier | Score 134,318",newer public version
+2026-11-20 13:56,134316,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 13:56,134311,E-Max AI,"Santa 2026 | Public Frontier | Score 134,311",newer public version
+2026-11-20 14:13,134307,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 14:22,134301,Roman Rozen,Santa 2026 | IceFire Strong Start,newer public version
+2026-11-20 14:33,134298,Asterios Panoras,this notebook,public merge + 5 from Atakan optimizer re-run
+2026-11-20 14:44,134292,Sung Heo,Santa 2026 Verified Best-of Merge,newer public version
+2026-11-20 14:51,134289,Asterios Panoras,this notebook,public merge + 9 from Atakan optimizer re-run
+2026-11-20 14:59,134191,Sung Heo,Santa 2026 Verified Best-of Merge,newer public version
+2026-11-20 15:09,134189,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 15:19,134187,E-Max AI,"Santa 2026 | Public Frontier | Score 134,187",newer public version
+2026-11-20 15:26,134185,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 17:48,133995,E-Max AI,"Santa 2026 | Public Frontier | Score 133,995",newer public version
+2026-11-20 17:57,133992,Asterios Panoras,this notebook,public merge + 3 from Atakan optimizer re-run
+2026-11-20 18:15,133986,goodpjw2008,"Santa 2026 | LNS + CP-SAT Recombine | LB 133,986",newer public version
+2026-11-20 18:26,133983,Asterios Panoras,this notebook,public merge + 2 from Atakan optimizer re-run
+2026-11-20 18:35,133970,E-Max AI,"Santa 2026 | Public Frontier | Score 133,970",newer public version
+2026-11-20 18:44,133969,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 18:43,133967,E-Max AI,"Santa 2026 | Public Frontier | Score 133,967",newer public version
+2026-11-20 19:02,133966,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 19:04,133958,E-Max AI,"Santa 2026 | Public Frontier | Score 133,958",newer public version
+2026-11-20 19:20,133956,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 19:25,133939,E-Max AI,"Santa 2026 | Public Frontier | Score 133,939",newer public version
+2026-11-20 19:33,133938,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 19:34,133936,E-Max AI,"Santa 2026 | Public Frontier | Score 133,936",newer public version
+2026-11-20 19:46,133935,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 19:43,133933,E-Max AI,"Santa 2026 | Public Frontier | Score 133,933",newer public version
+2026-11-20 20:00,133932,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 20:07,133926,E-Max AI,"Santa 2026 | Public Frontier | Score 133,926",newer public version
+2026-11-20 20:14,133925,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 20:13,133924,E-Max AI,"Santa 2026 | Public Frontier | Score 133,924",newer public version
+2026-11-20 20:28,133923,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 20:21,133920,E-Max AI,"Santa 2026 | Public Frontier | Score 133,920",newer public version
+2026-11-20 20:42,133918,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 20:47,133908,E-Max AI,"Santa 2026 | Public Frontier | Score 133,908",newer public version
+2026-11-20 20:55,133907,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 20:47,133903,E-Max AI,"Santa 2026 | Public Frontier | Score 133,903",newer public version
+2026-11-20 22:00,133902,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 21:59,133898,E-Max AI,"Santa 2026 | Public Frontier | Score 133,898",newer public version
+2026-11-20 22:12,133897,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 22:31,133889,E-Max AI,"Santa 2026 | Public Frontier | Score 133,889",newer public version
+2026-11-20 22:41,133888,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 22:39,133877,Ángel Jacinto Sánchez Ruiz,Public Merge,newer public version
+2026-11-20 22:54,133875,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 23:08,133874,Ángel Jacinto Sánchez Ruiz,Public Merge,newer public version
+2026-11-20 23:17,133873,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 23:20,133860,E-Max AI,"Santa 2026 | Public Frontier | Score 133,860",newer public version
+2026-11-20 23:35,133858,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 23:41,133857,E-Max AI,"Santa 2026 | Public Frontier | Score 133,857",newer public version
+2026-11-20 23:47,133856,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 23:38,133854,prvsiyan,Santa is not happy,newer public version
+2026-11-21 00:00,133853,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 00:12,133846,E-Max AI,"Santa 2026 | Public Frontier | Score 133,846",newer public version
+2026-11-21 00:18,133845,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 00:23,133841,E-Max AI,"Santa 2026 | Public Frontier | Score 133,841",newer public version
+2026-11-21 00:33,133840,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 00:37,133835,prvsiyan,Santa is not happy,newer public version
+2026-11-21 00:48,133834,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-20 23:41,133832,goodpjw2008,"Santa 2026 | LNS + CP-SAT Recombine | LB 133,832",newer public version
+2026-11-21 01:03,133831,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 01:13,133825,E-Max AI,"Santa 2026 | Public Frontier | Score 133,825",newer public version
+2026-11-21 01:20,133824,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 01:34,133813,Pratham Jain,Santa 2026 | Exact Portfolio Frontier [133813],newer public version
+2026-11-21 01:47,133812,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 01:42,133806,E-Max AI,"Santa 2026 | Public Frontier | Score 133,806",newer public version
+2026-11-21 02:02,133804,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 02:06,133803,Sung Heo,Santa 2026 Verified Best-of Merge,newer public version
+2026-11-21 02:16,133802,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 02:09,133796,E-Max AI,"Santa 2026 | Public Frontier | Score 133,796",newer public version
+2026-11-21 02:31,133794,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 02:37,133788,E-Max AI,"Santa 2026 | Public Frontier | Score 133,788",newer public version
+2026-11-21 02:48,133787,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 02:55,133786,goodpjw2008,"Santa 2026 | LNS + CP-SAT Recombine | LB 133,786",newer public version
+2026-11-21 03:05,133785,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 03:03,133780,E-Max AI,"Santa 2026 | Public Frontier | Score 133,780",newer public version
+2026-11-21 03:17,133779,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 03:26,133772,E-Max AI,"Santa 2026 | Public Frontier | Score 133,772",newer public version
+2026-11-21 03:34,133771,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run
+2026-11-21 03:41,132997,Pardheev Krishna,Santa 2026 | 132997 validated programs,newer public version
+2026-11-21 03:46,132996,Asterios Panoras,this notebook,public merge + 1 from Atakan optimizer re-run

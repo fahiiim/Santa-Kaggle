@@ -1,0 +1,15 @@
+{
+  "source": "asteriospanoras/santa-2026-best-public-score-a-gift-per-run",
+  "notebook_sha256": "f31f9a8c9c49e5567b1f13e06ff38b492d2f4b5328c3041ef4033d0b4f987b45",
+  "dataset_sha256": "a7b96b0592312b1d212c01e8c0e948c58508024e18bea78d280d512c4a001521",
+  "dataset_score": 132997,
+  "changes": [
+    {
+      "id": "scored_0549",
+      "before": 116,
+      "after": 115
+    }
+  ],
+  "snapshot_score": 132996,
+  "snapshot_sha256": "8df92d0eb23c29c5dfe761b6080456e553cd51109e013a505b450686fcd655a3"
+}

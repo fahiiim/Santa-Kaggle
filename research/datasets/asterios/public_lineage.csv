@@ -1,0 +1,17 @@
+utc,score,author,work,note
+2026-11-18 00:00,1490379,Kaggle,sample_submission.csv,baseline programs supplied with the data
+2026-11-18 03:05,191867,Tony Li,Elf Calculator With Register Reuse,backward beam over a two-step dictionary + register reuse
+2026-11-18 16:42,142940,konbu17,Santa 2026: Wider Dictionary + Portfolio,"wider dictionary, 50-setting portfolio, register-aware planner, re-allocation (~1100 CPU-hours)"
+2026-11-18 17:18,142856,Elias T.-H. Shieh,Verified Best Programs,"Mizero Lucky Gall's peephole pass, more beam settings, allocator restarts"
+2026-11-18 19:52,141376,Sargis Khachatryan,Elf Calc | Cross-Trace MILP + Arithmetic Cuts,cross-trace MILP recipe selection
+2026-11-18 19:55,141369,Nilanjan_Saha123,Best-of-Public Elf Optimizer,"graph rewrites, exact MILP, window optimizer, suffix target rebuilder"
+2026-11-18 21:46,141363,Angel Jacinto Sanchez Ruiz,Public Merge,per-puzzle merge of public files
+2026-11-18 22:16,141361,Nilanjan_Saha123,Best-of-Public Elf Optimizer,re-run on the newer public files
+2026-11-18 22:53,141339,Atakan Aldemir,Joint Recipes for Large Puzzles,"scaffold exchange: cut a shared helper with all its consumers, re-price jointly"
+2026-11-18 23:36,141336,Roman Rozen,Santa 2026 | IceFire Strong Start,strong-start portfolio
+2026-11-18 23:36,141333,Ertugrul Ozer,Santa 2026 | Deep Cone & Joint Scaffold Optimizer,deep cones + joint scaffold optimizer
+2026-11-19 00:00,141330,Asterios Panoras,this notebook (v6),per-puzzle merge of all public programs
+2026-11-19 01:00,141329,Asterios Panoras,this notebook (v8),merge + our helper-group joint rebuild (scored_0744 -1)
+2026-11-19 00:34,141312,Ertugrul Ozer,Santa 2026 | Starter Notebook!,starter + merged programs
+2026-11-19 00:36,141309,Roman Rozen,Santa 2026 | IceFire Strong Start,strong-start portfolio (new version)
+2026-11-19 01:00,141308,Asterios Panoras,this notebook (v11),merge + scored_0590 -1 (graph passes re-run)
