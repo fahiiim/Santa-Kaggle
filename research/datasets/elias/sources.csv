@@ -1,0 +1,1001 @@
+id,instructions,source,public_method,public_setting,shorter_than_konbu17_v10_by
+scored_0001,231,our search and Mizero's peephole pass,,,1
+scored_0002,248,konbu17 dataset v10,suffix re-solve,,0
+scored_0003,215,konbu17 dataset v10,graph recombination,,0
+scored_0004,213,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0005,52,konbu17 dataset v10,graph recombination,,0
+scored_0006,144,konbu17 dataset v10,graph recombination,,0
+scored_0007,169,our search and Mizero's peephole pass,,,1
+scored_0008,120,konbu17 dataset v10,graph recombination,,0
+scored_0009,34,konbu17 dataset v10,graph recombination,,0
+scored_0010,181,konbu17 dataset v10,graph recombination,,0
+scored_0011,133,konbu17 dataset v10,graph recombination,,0
+scored_0012,184,konbu17 dataset v10,graph recombination,,0
+scored_0013,177,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0014,27,konbu17 dataset v10,suffix re-solve,,0
+scored_0015,222,konbu17 dataset v10,register re-allocation,,0
+scored_0016,168,konbu17 dataset v10,graph recombination,,0
+scored_0017,132,konbu17 dataset v10,graph recombination,,0
+scored_0018,126,konbu17 dataset v10,graph recombination,,0
+scored_0019,25,konbu17 dataset v10,suffix re-solve,,0
+scored_0020,245,konbu17 dataset v10,suffix re-solve,,0
+scored_0021,44,konbu17 dataset v10,suffix re-solve,,0
+scored_0022,124,our search and Mizero's peephole pass,,,1
+scored_0023,160,our search and Mizero's peephole pass,,,1
+scored_0024,32,konbu17 dataset v10,public notebook,mizeroluckygall/elf-calc-cost-aware-registers-peephole-pass,0
+scored_0025,146,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0026,182,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0027,117,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0028,152,konbu17 dataset v10,suffix re-solve,,0
+scored_0029,39,konbu17 dataset v10,graph recombination,,0
+scored_0030,203,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0031,249,konbu17 dataset v10,exact program rewrites,,0
+scored_0032,116,our search and Mizero's peephole pass,,,1
+scored_0033,211,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0034,168,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0035,119,our search and Mizero's peephole pass,,,1
+scored_0036,234,konbu17 dataset v10,graph recombination,,0
+scored_0037,198,konbu17 dataset v10,graph recombination,,0
+scored_0038,150,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0039,120,our search and Mizero's peephole pass,,,1
+scored_0040,173,our search and Mizero's peephole pass,,,1
+scored_0041,148,"konbu17 dataset, earlier version",,,1
+scored_0042,165,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0043,214,konbu17 dataset v10,graph recombination,,0
+scored_0044,80,our search and Mizero's peephole pass,,,3
+scored_0045,163,konbu17 dataset v10,graph recombination,,0
+scored_0046,33,konbu17 dataset v10,suffix re-solve,,0
+scored_0047,172,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0048,147,konbu17 dataset v10,graph recombination,,0
+scored_0049,162,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0050,28,our search and Mizero's peephole pass,,,1
+scored_0051,283,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0052,115,konbu17 dataset v10,graph recombination,,0
+scored_0053,123,our search and Mizero's peephole pass,,,3
+scored_0054,196,konbu17 dataset v10,graph recombination,,0
+scored_0055,81,our search and Mizero's peephole pass,,,1
+scored_0056,26,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0057,216,konbu17 dataset v10,suffix re-solve,,0
+scored_0058,272,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0059,142,konbu17 dataset v10,graph recombination,,0
+scored_0060,256,konbu17 dataset v10,graph recombination,,0
+scored_0061,4,konbu17 dataset v10,beam portfolio,"width 100, alpha 0.18, leaves 52/56",0
+scored_0062,149,konbu17 dataset v10,graph recombination,,0
+scored_0063,119,our search and Mizero's peephole pass,,,5
+scored_0064,135,konbu17 dataset v10,graph recombination,,0
+scored_0065,38,konbu17 dataset v10,cheapest-first replanning,,0
+scored_0066,38,konbu17 dataset v10,suffix re-solve,,0
+scored_0067,260,konbu17 dataset v10,exact program rewrites,,0
+scored_0068,156,konbu17 dataset v10,suffix re-solve,,0
+scored_0069,276,konbu17 dataset v10,graph recombination,,0
+scored_0070,145,konbu17 dataset v10,graph recombination,,0
+scored_0071,119,konbu17 dataset v10,graph recombination,,0
+scored_0072,131,konbu17 dataset v10,graph recombination,,0
+scored_0073,128,our search and Mizero's peephole pass,,,1
+scored_0074,209,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0075,257,konbu17 dataset v10,suffix re-solve,,0
+scored_0076,147,konbu17 dataset v10,suffix re-solve,,0
+scored_0077,113,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0078,111,konbu17 dataset v10,suffix re-solve,,0
+scored_0079,157,konbu17 dataset v10,register re-allocation,,0
+scored_0080,147,konbu17 dataset v10,suffix re-solve,,0
+scored_0081,130,konbu17 dataset v10,graph recombination,,0
+scored_0082,105,our search and Mizero's peephole pass,,,20
+scored_0083,177,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0084,41,konbu17 dataset v10,graph recombination,,0
+scored_0085,98,konbu17 dataset v10,suffix re-solve,,0
+scored_0086,112,konbu17 dataset v10,graph recombination,,0
+scored_0087,244,konbu17 dataset v10,suffix re-solve,,0
+scored_0088,206,our search and Mizero's peephole pass,,,1
+scored_0089,123,konbu17 dataset v10,graph recombination,,0
+scored_0090,184,konbu17 dataset v10,graph recombination,,0
+scored_0091,30,konbu17 dataset v10,graph recombination,,0
+scored_0092,40,konbu17 dataset v10,suffix re-solve,,0
+scored_0093,112,our search and Mizero's peephole pass,,,1
+scored_0094,257,konbu17 dataset v10,exact program rewrites,,0
+scored_0095,35,our search and Mizero's peephole pass,,,1
+scored_0096,175,konbu17 dataset v10,suffix re-solve,,0
+scored_0097,99,konbu17 dataset v10,graph recombination,,0
+scored_0098,185,konbu17 dataset v10,graph recombination,,0
+scored_0099,156,konbu17 dataset v10,graph recombination,,0
+scored_0100,149,konbu17 dataset v10,graph recombination,,0
+scored_0101,128,konbu17 dataset v10,graph recombination,,0
+scored_0102,152,konbu17 dataset v10,graph recombination,,0
+scored_0103,44,our search and Mizero's peephole pass,,,2
+scored_0104,232,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0105,154,konbu17 dataset v10,exact program rewrites,,0
+scored_0106,225,konbu17 dataset v10,graph recombination,,0
+scored_0107,246,konbu17 dataset v10,suffix re-solve,,0
+scored_0108,182,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0109,141,our search and Mizero's peephole pass,,,2
+scored_0110,174,konbu17 dataset v10,suffix re-solve,,0
+scored_0111,213,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0112,214,konbu17 dataset v10,suffix re-solve,,0
+scored_0113,28,our search and Mizero's peephole pass,,,1
+scored_0114,172,konbu17 dataset v10,suffix re-solve,,0
+scored_0115,208,konbu17 dataset v10,register re-allocation,,0
+scored_0116,91,konbu17 dataset v10,graph recombination,,0
+scored_0117,191,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0118,110,konbu17 dataset v10,suffix re-solve,,0
+scored_0119,226,konbu17 dataset v10,graph recombination,,0
+scored_0120,200,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0121,48,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0122,161,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0123,221,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0124,26,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0125,117,konbu17 dataset v10,graph recombination,,0
+scored_0126,4,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0127,117,our search and Mizero's peephole pass,,,1
+scored_0128,129,konbu17 dataset v10,graph recombination,,0
+scored_0129,268,konbu17 dataset v10,suffix re-solve,,0
+scored_0130,25,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0131,100,konbu17 dataset v10,graph recombination,,0
+scored_0132,110,konbu17 dataset v10,graph recombination,,0
+scored_0133,226,our search and Mizero's peephole pass,,,1
+scored_0134,30,konbu17 dataset v10,exact program rewrites,,0
+scored_0135,98,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0136,101,konbu17 dataset v10,graph recombination,,0
+scored_0137,56,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0138,97,konbu17 dataset v10,graph recombination,,0
+scored_0139,182,our search and Mizero's peephole pass,,,1
+scored_0140,163,our search and Mizero's peephole pass,,,2
+scored_0141,134,konbu17 dataset v10,graph recombination,,0
+scored_0142,122,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0143,133,our search and Mizero's peephole pass,,,1
+scored_0144,122,our search and Mizero's peephole pass,,,1
+scored_0145,220,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0146,261,konbu17 dataset v10,suffix re-solve,,0
+scored_0147,100,our search and Mizero's peephole pass,,,1
+scored_0148,177,konbu17 dataset v10,graph recombination,,0
+scored_0149,18,our search and Mizero's peephole pass,,,1
+scored_0150,168,konbu17 dataset v10,graph recombination,,0
+scored_0151,28,konbu17 dataset v10,graph recombination,,0
+scored_0152,124,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0153,110,konbu17 dataset v10,graph recombination,,0
+scored_0154,169,konbu17 dataset v10,graph recombination,,0
+scored_0155,225,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0156,136,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0157,159,konbu17 dataset v10,graph recombination,,0
+scored_0158,153,konbu17 dataset v10,graph recombination,,0
+scored_0159,229,our search and Mizero's peephole pass,,,1
+scored_0160,187,our search and Mizero's peephole pass,,,1
+scored_0161,161,konbu17 dataset v10,graph recombination,,0
+scored_0162,182,konbu17 dataset v10,graph recombination,,0
+scored_0163,250,konbu17 dataset v10,suffix re-solve,,0
+scored_0164,129,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0165,244,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0166,209,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0167,253,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0168,268,konbu17 dataset v10,suffix re-solve,,0
+scored_0169,105,our search and Mizero's peephole pass,,,1
+scored_0170,225,konbu17 dataset v10,graph recombination,,0
+scored_0171,135,konbu17 dataset v10,graph recombination,,0
+scored_0172,167,konbu17 dataset v10,graph recombination,,0
+scored_0173,185,konbu17 dataset v10,graph recombination,,0
+scored_0174,141,konbu17 dataset v10,graph recombination,,0
+scored_0175,104,konbu17 dataset v10,graph recombination,,0
+scored_0176,118,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0177,131,our search and Mizero's peephole pass,,,1
+scored_0178,114,konbu17 dataset v10,graph recombination,,0
+scored_0179,212,konbu17 dataset v10,graph recombination,,0
+scored_0180,91,our search and Mizero's peephole pass,,,1
+scored_0181,30,our search and Mizero's peephole pass,,,1
+scored_0182,155,our search and Mizero's peephole pass,,,1
+scored_0183,279,konbu17 dataset v10,suffix re-solve,,0
+scored_0184,136,our search and Mizero's peephole pass,,,2
+scored_0185,158,our search and Mizero's peephole pass,,,3
+scored_0186,143,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0187,101,konbu17 dataset v10,graph recombination,,0
+scored_0188,101,konbu17 dataset v10,graph recombination,,0
+scored_0189,150,our search and Mizero's peephole pass,,,2
+scored_0190,129,konbu17 dataset v10,graph recombination,,0
+scored_0191,132,konbu17 dataset v10,graph recombination,,0
+scored_0192,151,our search and Mizero's peephole pass,,,1
+scored_0193,129,konbu17 dataset v10,graph recombination,,0
+scored_0194,157,konbu17 dataset v10,graph recombination,,0
+scored_0195,129,our search and Mizero's peephole pass,,,1
+scored_0196,26,our search and Mizero's peephole pass,,,1
+scored_0197,127,our search and Mizero's peephole pass,,,1
+scored_0198,219,konbu17 dataset v10,graph recombination,,0
+scored_0199,102,konbu17 dataset v10,suffix re-solve,,0
+scored_0200,137,konbu17 dataset v10,graph recombination,,0
+scored_0201,157,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0202,128,konbu17 dataset v10,graph recombination,,0
+scored_0203,219,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0204,218,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0205,135,konbu17 dataset v10,graph recombination,,0
+scored_0206,160,konbu17 dataset v10,graph recombination,,0
+scored_0207,224,konbu17 dataset v10,exact program rewrites,,0
+scored_0208,231,konbu17 dataset v10,graph recombination,,0
+scored_0209,222,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0210,95,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0211,40,konbu17 dataset v10,graph recombination,,0
+scored_0212,21,our search and Mizero's peephole pass,,,1
+scored_0213,126,konbu17 dataset v10,exact program rewrites,,0
+scored_0214,162,konbu17 dataset v10,suffix re-solve,,0
+scored_0215,162,konbu17 dataset v10,graph recombination,,0
+scored_0216,139,konbu17 dataset v10,graph recombination,,0
+scored_0217,237,konbu17 dataset v10,graph recombination,,0
+scored_0218,280,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0219,129,konbu17 dataset v10,graph recombination,,0
+scored_0220,117,konbu17 dataset v10,suffix re-solve,,0
+scored_0221,39,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0222,35,our search and Mizero's peephole pass,,,1
+scored_0223,208,konbu17 dataset v10,suffix re-solve,,0
+scored_0224,179,our search and Mizero's peephole pass,,,1
+scored_0225,115,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0226,125,our search and Mizero's peephole pass,,,1
+scored_0227,151,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0228,123,our search and Mizero's peephole pass,,,1
+scored_0229,146,konbu17 dataset v10,graph recombination,,0
+scored_0230,212,our search and Mizero's peephole pass,,,1
+scored_0231,181,konbu17 dataset v10,graph recombination,,0
+scored_0232,166,konbu17 dataset v10,graph recombination,,0
+scored_0233,36,konbu17 dataset v10,graph recombination,,0
+scored_0234,179,konbu17 dataset v10,suffix re-solve,,0
+scored_0235,210,konbu17 dataset v10,graph recombination,,0
+scored_0236,112,konbu17 dataset v10,graph recombination,,0
+scored_0237,30,konbu17 dataset v10,graph recombination,,0
+scored_0238,145,konbu17 dataset v10,graph recombination,,0
+scored_0239,174,our search and Mizero's peephole pass,,,1
+scored_0240,119,our search and Mizero's peephole pass,,,2
+scored_0241,29,konbu17 dataset v10,public notebook + exact rewrites,thisray/beam-search-over-a-two-step-dictionary-174-827,0
+scored_0242,160,konbu17 dataset v10,suffix re-solve,,0
+scored_0243,122,konbu17 dataset v10,graph recombination,,0
+scored_0244,192,konbu17 dataset v10,graph recombination,,0
+scored_0245,119,our search and Mizero's peephole pass,,,1
+scored_0246,141,konbu17 dataset v10,graph recombination,,0
+scored_0247,136,konbu17 dataset v10,graph recombination,,0
+scored_0248,176,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0249,256,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0250,24,konbu17 dataset v10,graph recombination,,0
+scored_0251,213,konbu17 dataset v10,graph recombination,,0
+scored_0252,67,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0253,79,our search and Mizero's peephole pass,,,1
+scored_0254,229,konbu17 dataset v10,graph recombination,,0
+scored_0255,273,konbu17 dataset v10,register re-allocation,,0
+scored_0256,90,our search and Mizero's peephole pass,,,1
+scored_0257,199,konbu17 dataset v10,graph recombination,,0
+scored_0258,273,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0259,115,konbu17 dataset v10,suffix re-solve,,0
+scored_0260,95,konbu17 dataset v10,graph recombination,,0
+scored_0261,169,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0262,215,konbu17 dataset v10,suffix re-solve,,0
+scored_0263,234,konbu17 dataset v10,suffix re-solve,,0
+scored_0264,217,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0265,193,our search and Mizero's peephole pass,,,1
+scored_0266,119,our search and Mizero's peephole pass,,,1
+scored_0267,121,our search and Mizero's peephole pass,,,1
+scored_0268,202,our search and Mizero's peephole pass,,,1
+scored_0269,279,konbu17 dataset v10,suffix re-solve,,0
+scored_0270,127,our search and Mizero's peephole pass,,,1
+scored_0271,42,konbu17 dataset v10,suffix re-solve,,0
+scored_0272,23,konbu17 dataset v10,suffix re-solve,,0
+scored_0273,181,our search and Mizero's peephole pass,,,1
+scored_0274,164,our search and Mizero's peephole pass,,,1
+scored_0275,148,our search and Mizero's peephole pass,,,2
+scored_0276,75,konbu17 dataset v10,suffix re-solve,,0
+scored_0277,136,konbu17 dataset v10,graph recombination,,0
+scored_0278,85,konbu17 dataset v10,graph recombination,,0
+scored_0279,261,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0280,147,konbu17 dataset v10,graph recombination,,0
+scored_0281,185,konbu17 dataset v10,graph recombination,,0
+scored_0282,47,our search and Mizero's peephole pass,,,1
+scored_0283,215,konbu17 dataset v10,graph recombination,,0
+scored_0284,147,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0285,211,konbu17 dataset v10,graph recombination,,0
+scored_0286,136,our search and Mizero's peephole pass,,,1
+scored_0287,195,konbu17 dataset v10,graph recombination,,0
+scored_0288,140,konbu17 dataset v10,graph recombination,,0
+scored_0289,20,konbu17 dataset v10,register-aware beam,,0
+scored_0290,150,konbu17 dataset v10,exact program rewrites,,0
+scored_0291,164,konbu17 dataset v10,suffix re-solve,,0
+scored_0292,53,konbu17 dataset v10,public notebook,b05204047elias/verified-best-of-public-programs-161-8k,0
+scored_0293,193,konbu17 dataset v10,graph recombination,,0
+scored_0294,159,konbu17 dataset v10,graph recombination,,0
+scored_0295,130,our search and Mizero's peephole pass,,,1
+scored_0296,42,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0297,127,konbu17 dataset v10,graph recombination,,0
+scored_0298,103,our search and Mizero's peephole pass,,,1
+scored_0299,94,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0300,40,konbu17 dataset v10,register re-allocation,,0
+scored_0301,4,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0302,137,our search and Mizero's peephole pass,,,1
+scored_0303,203,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0304,155,our search and Mizero's peephole pass,,,1
+scored_0305,164,our search and Mizero's peephole pass,,,1
+scored_0306,262,konbu17 dataset v10,suffix re-solve,,0
+scored_0307,126,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0308,34,konbu17 dataset v10,graph recombination,,0
+scored_0309,133,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0310,126,our search and Mizero's peephole pass,,,1
+scored_0311,113,konbu17 dataset v10,graph recombination,,0
+scored_0312,249,konbu17 dataset v10,suffix re-solve,,0
+scored_0313,174,konbu17 dataset v10,graph recombination,,0
+scored_0314,190,konbu17 dataset v10,graph recombination,,0
+scored_0315,225,konbu17 dataset v10,graph recombination,,0
+scored_0316,116,konbu17 dataset v10,graph recombination,,0
+scored_0317,179,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0318,183,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0319,225,konbu17 dataset v10,graph recombination,,0
+scored_0320,28,our search and Mizero's peephole pass,,,2
+scored_0321,278,konbu17 dataset v10,suffix re-solve,,0
+scored_0322,177,konbu17 dataset v10,suffix re-solve,,0
+scored_0323,149,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0324,182,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0325,123,konbu17 dataset v10,graph recombination,,0
+scored_0326,149,konbu17 dataset v10,graph recombination,,0
+scored_0327,138,konbu17 dataset v10,graph recombination,,0
+scored_0328,232,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0329,135,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0330,144,our search and Mizero's peephole pass,,,2
+scored_0331,250,konbu17 dataset v10,suffix re-solve,,0
+scored_0332,149,konbu17 dataset v10,suffix re-solve,,0
+scored_0333,216,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0334,233,konbu17 dataset v10,graph recombination,,0
+scored_0335,196,konbu17 dataset v10,graph recombination,,0
+scored_0336,157,konbu17 dataset v10,graph recombination,,0
+scored_0337,125,konbu17 dataset v10,graph recombination,,0
+scored_0338,180,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0339,96,konbu17 dataset v10,graph recombination,,0
+scored_0340,116,konbu17 dataset v10,graph recombination,,0
+scored_0341,136,konbu17 dataset v10,graph recombination,,0
+scored_0342,217,konbu17 dataset v10,graph recombination,,0
+scored_0343,117,konbu17 dataset v10,exact program rewrites,,0
+scored_0344,162,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0345,204,konbu17 dataset v10,suffix re-solve,,0
+scored_0346,170,konbu17 dataset v10,suffix re-solve,,0
+scored_0347,113,konbu17 dataset v10,graph recombination,,0
+scored_0348,3,konbu17 dataset v10,beam portfolio,"width 100, alpha 0.18, leaves 52/56",0
+scored_0349,186,konbu17 dataset v10,graph recombination,,0
+scored_0350,56,konbu17 dataset v10,graph recombination,,0
+scored_0351,159,our search and Mizero's peephole pass,,,1
+scored_0352,229,konbu17 dataset v10,suffix re-solve,,0
+scored_0353,149,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0354,147,our search and Mizero's peephole pass,,,1
+scored_0355,123,konbu17 dataset v10,graph recombination,,0
+scored_0356,89,our search and Mizero's peephole pass,,,1
+scored_0357,232,konbu17 dataset v10,exact program rewrites,,0
+scored_0358,154,konbu17 dataset v10,graph recombination,,0
+scored_0359,117,our search and Mizero's peephole pass,,,1
+scored_0360,131,our search and Mizero's peephole pass,,,1
+scored_0361,174,konbu17 dataset v10,graph recombination,,0
+scored_0362,116,konbu17 dataset v10,graph recombination,,0
+scored_0363,164,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0364,159,konbu17 dataset v10,graph recombination,,0
+scored_0365,4,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0366,129,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0367,121,konbu17 dataset v10,graph recombination,,0
+scored_0368,29,konbu17 dataset v10,graph recombination,,0
+scored_0369,241,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0370,266,konbu17 dataset v10,graph recombination,,0
+scored_0371,135,konbu17 dataset v10,graph recombination,,0
+scored_0372,120,konbu17 dataset v10,graph recombination,,0
+scored_0373,221,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0374,220,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0375,209,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0376,27,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0377,93,konbu17 dataset v10,graph recombination,,0
+scored_0378,88,our search and Mizero's peephole pass,,,1
+scored_0379,122,konbu17 dataset v10,graph recombination,,0
+scored_0380,159,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0381,204,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0382,146,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0383,146,konbu17 dataset v10,graph recombination,,0
+scored_0384,151,konbu17 dataset v10,suffix re-solve,,0
+scored_0385,145,konbu17 dataset v10,graph recombination,,0
+scored_0386,192,konbu17 dataset v10,graph recombination,,0
+scored_0387,24,our search and Mizero's peephole pass,,,1
+scored_0388,19,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0389,175,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0390,108,our search and Mizero's peephole pass,,,2
+scored_0391,209,konbu17 dataset v10,graph recombination,,0
+scored_0392,111,konbu17 dataset v10,graph recombination,,0
+scored_0393,25,our search and Mizero's peephole pass,,,1
+scored_0394,138,konbu17 dataset v10,graph recombination,,0
+scored_0395,93,konbu17 dataset v10,graph recombination,,0
+scored_0396,36,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0397,194,konbu17 dataset v10,graph recombination,,0
+scored_0398,208,konbu17 dataset v10,graph recombination,,0
+scored_0399,21,our search and Mizero's peephole pass,,,1
+scored_0400,223,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0401,29,konbu17 dataset v10,public notebook,mizeroluckygall/elf-calc-cost-aware-registers-peephole-pass,0
+scored_0402,96,konbu17 dataset v10,graph recombination,,0
+scored_0403,232,konbu17 dataset v10,suffix re-solve,,0
+scored_0404,111,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0405,272,konbu17 dataset v10,suffix re-solve,,0
+scored_0406,134,konbu17 dataset v10,graph recombination,,0
+scored_0407,161,konbu17 dataset v10,graph recombination,,0
+scored_0408,165,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0409,23,konbu17 dataset v10,suffix re-solve,,0
+scored_0410,180,our search and Mizero's peephole pass,,,1
+scored_0411,180,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0412,179,konbu17 dataset v10,graph recombination,,0
+scored_0413,159,konbu17 dataset v10,graph recombination,,0
+scored_0414,125,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0415,156,konbu17 dataset v10,suffix re-solve,,0
+scored_0416,168,konbu17 dataset v10,graph recombination,,0
+scored_0417,172,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0418,126,konbu17 dataset v10,graph recombination,,0
+scored_0419,24,konbu17 dataset v10,graph recombination,,0
+scored_0420,154,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0421,151,konbu17 dataset v10,graph recombination,,0
+scored_0422,167,konbu17 dataset v10,suffix re-solve,,0
+scored_0423,97,konbu17 dataset v10,graph recombination,,0
+scored_0424,224,konbu17 dataset v10,graph recombination,,0
+scored_0425,27,konbu17 dataset v10,graph recombination,,0
+scored_0426,142,konbu17 dataset v10,graph recombination,,0
+scored_0427,148,konbu17 dataset v10,graph recombination,,0
+scored_0428,211,konbu17 dataset v10,suffix re-solve,,0
+scored_0429,116,konbu17 dataset v10,graph recombination,,0
+scored_0430,93,konbu17 dataset v10,graph recombination,,0
+scored_0431,89,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0432,124,our search and Mizero's peephole pass,,,2
+scored_0433,138,our search and Mizero's peephole pass,,,1
+scored_0434,111,konbu17 dataset v10,suffix re-solve,,0
+scored_0435,152,konbu17 dataset v10,graph recombination,,0
+scored_0436,140,konbu17 dataset v10,graph recombination,,0
+scored_0437,164,konbu17 dataset v10,graph recombination,,0
+scored_0438,201,konbu17 dataset v10,suffix re-solve,,0
+scored_0439,156,our search and Mizero's peephole pass,,,2
+scored_0440,189,konbu17 dataset v10,graph recombination,,0
+scored_0441,181,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0442,177,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0443,30,konbu17 dataset v10,suffix re-solve,,0
+scored_0444,244,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0445,233,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0446,246,konbu17 dataset v10,graph recombination,,0
+scored_0447,225,konbu17 dataset v10,suffix re-solve,,0
+scored_0448,206,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0449,102,konbu17 dataset v10,graph recombination,,0
+scored_0450,278,konbu17 dataset v10,exact program rewrites,,0
+scored_0451,122,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0452,208,konbu17 dataset v10,graph recombination,,0
+scored_0453,119,our search and Mizero's peephole pass,,,1
+scored_0454,207,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0455,30,our search and Mizero's peephole pass,,,2
+scored_0456,123,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0457,143,our search and Mizero's peephole pass,,,1
+scored_0458,152,konbu17 dataset v10,graph recombination,,0
+scored_0459,85,konbu17 dataset v10,graph recombination,,0
+scored_0460,164,konbu17 dataset v10,suffix re-solve,,0
+scored_0461,29,our search and Mizero's peephole pass,,,2
+scored_0462,121,konbu17 dataset v10,graph recombination,,0
+scored_0463,108,our search and Mizero's peephole pass,,,1
+scored_0464,83,our search and Mizero's peephole pass,,,1
+scored_0465,141,konbu17 dataset v10,graph recombination,,0
+scored_0466,187,konbu17 dataset v10,graph recombination,,0
+scored_0467,99,our search and Mizero's peephole pass,,,4
+scored_0468,156,konbu17 dataset v10,graph recombination,,0
+scored_0469,90,konbu17 dataset v10,graph recombination,,0
+scored_0470,260,konbu17 dataset v10,graph recombination,,0
+scored_0471,103,our search and Mizero's peephole pass,,,2
+scored_0472,22,our search and Mizero's peephole pass,,,1
+scored_0473,28,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0474,90,konbu17 dataset v10,graph recombination,,0
+scored_0475,201,konbu17 dataset v10,graph recombination,,0
+scored_0476,211,konbu17 dataset v10,exact program rewrites,,0
+scored_0477,167,"konbu17 dataset, earlier version",,,1
+scored_0478,84,konbu17 dataset v10,suffix re-solve,,0
+scored_0479,119,konbu17 dataset v10,exact program rewrites,,0
+scored_0480,151,konbu17 dataset v10,graph recombination,,0
+scored_0481,182,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0482,185,konbu17 dataset v10,graph recombination,,0
+scored_0483,168,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0484,141,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0485,2,konbu17 dataset v10,beam portfolio,"width 100, alpha 0.18, leaves 52/56",0
+scored_0486,111,our search and Mizero's peephole pass,,,1
+scored_0487,28,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0488,150,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0489,149,konbu17 dataset v10,suffix re-solve,,0
+scored_0490,4,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0491,187,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0492,36,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0493,230,konbu17 dataset v10,suffix re-solve,,0
+scored_0494,216,konbu17 dataset v10,graph recombination,,0
+scored_0495,110,our search and Mizero's peephole pass,,,1
+scored_0496,131,konbu17 dataset v10,graph recombination,,0
+scored_0497,171,konbu17 dataset v10,graph recombination,,0
+scored_0498,154,konbu17 dataset v10,graph recombination,,0
+scored_0499,142,konbu17 dataset v10,graph recombination,,0
+scored_0500,86,our search and Mizero's peephole pass,,,1
+scored_0501,142,konbu17 dataset v10,graph recombination,,0
+scored_0502,164,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0503,90,konbu17 dataset v10,graph recombination,,0
+scored_0504,191,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0505,123,our search and Mizero's peephole pass,,,4
+scored_0506,126,konbu17 dataset v10,graph recombination,,0
+scored_0507,167,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0508,203,konbu17 dataset v10,graph recombination,,0
+scored_0509,138,konbu17 dataset v10,graph recombination,,0
+scored_0510,96,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0511,245,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0512,152,konbu17 dataset v10,graph recombination,,0
+scored_0513,154,our search and Mizero's peephole pass,,,1
+scored_0514,214,konbu17 dataset v10,graph recombination,,0
+scored_0515,29,konbu17 dataset v10,graph recombination,,0
+scored_0516,162,konbu17 dataset v10,graph recombination,,0
+scored_0517,163,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0518,197,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0519,94,our search and Mizero's peephole pass,,,1
+scored_0520,177,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0521,145,our search and Mizero's peephole pass,,,1
+scored_0522,92,konbu17 dataset v10,graph recombination,,0
+scored_0523,125,konbu17 dataset v10,graph recombination,,0
+scored_0524,135,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0525,114,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0526,215,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0527,222,konbu17 dataset v10,suffix re-solve,,0
+scored_0528,137,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0529,152,konbu17 dataset v10,graph recombination,,0
+scored_0530,160,konbu17 dataset v10,graph recombination,,0
+scored_0531,188,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0532,81,konbu17 dataset v10,graph recombination,,0
+scored_0533,118,konbu17 dataset v10,graph recombination,,0
+scored_0534,131,konbu17 dataset v10,graph recombination,,0
+scored_0535,142,konbu17 dataset v10,suffix re-solve,,0
+scored_0536,246,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0537,2,konbu17 dataset v10,beam portfolio,"width 100, alpha 0.18, leaves 52/56",0
+scored_0538,173,our search and Mizero's peephole pass,,,1
+scored_0539,96,konbu17 dataset v10,suffix re-solve,,0
+scored_0540,169,konbu17 dataset v10,graph recombination,,0
+scored_0541,55,konbu17 dataset v10,graph recombination,,0
+scored_0542,116,konbu17 dataset v10,suffix re-solve,,0
+scored_0543,103,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0544,176,our search and Mizero's peephole pass,,,1
+scored_0545,115,konbu17 dataset v10,graph recombination,,0
+scored_0546,151,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0547,112,konbu17 dataset v10,suffix re-solve,,0
+scored_0548,38,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0549,117,konbu17 dataset v10,suffix re-solve,,0
+scored_0550,97,our search and Mizero's peephole pass,,,1
+scored_0551,174,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0552,219,our search and Mizero's peephole pass,,,1
+scored_0553,177,konbu17 dataset v10,graph recombination,,0
+scored_0554,111,our search and Mizero's peephole pass,,,3
+scored_0555,131,konbu17 dataset v10,graph recombination,,0
+scored_0556,28,konbu17 dataset v10,suffix re-solve,,0
+scored_0557,120,our search and Mizero's peephole pass,,,1
+scored_0558,125,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0559,35,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0560,34,our search and Mizero's peephole pass,,,1
+scored_0561,103,our search and Mizero's peephole pass,,,1
+scored_0562,95,konbu17 dataset v10,graph recombination,,0
+scored_0563,113,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0564,26,our search and Mizero's peephole pass,,,3
+scored_0565,216,konbu17 dataset v10,exact program rewrites,,0
+scored_0566,24,konbu17 dataset v10,graph recombination,,0
+scored_0567,120,our search and Mizero's peephole pass,,,2
+scored_0568,125,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0569,153,our search and Mizero's peephole pass,,,1
+scored_0570,91,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0571,195,konbu17 dataset v10,graph recombination,,0
+scored_0572,228,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0573,182,our search and Mizero's peephole pass,,,1
+scored_0574,109,konbu17 dataset v10,exact program rewrites,,0
+scored_0575,129,konbu17 dataset v10,graph recombination,,0
+scored_0576,162,our search and Mizero's peephole pass,,,1
+scored_0577,154,konbu17 dataset v10,graph recombination,,0
+scored_0578,114,our search and Mizero's peephole pass,,,1
+scored_0579,168,konbu17 dataset v10,graph recombination,,0
+scored_0580,227,konbu17 dataset v10,suffix re-solve,,0
+scored_0581,252,konbu17 dataset v10,exact program rewrites,,0
+scored_0582,181,konbu17 dataset v10,graph recombination,,0
+scored_0583,35,our search and Mizero's peephole pass,,,1
+scored_0584,46,our search and Mizero's peephole pass,,,1
+scored_0585,177,konbu17 dataset v10,graph recombination,,0
+scored_0586,89,konbu17 dataset v10,graph recombination,,0
+scored_0587,153,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0588,139,konbu17 dataset v10,suffix re-solve,,0
+scored_0589,90,our search and Mizero's peephole pass,,,2
+scored_0590,142,our search and Mizero's peephole pass,,,1
+scored_0591,133,konbu17 dataset v10,exact program rewrites,,0
+scored_0592,208,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0593,234,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0594,229,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0595,113,konbu17 dataset v10,graph recombination,,0
+scored_0596,117,our search and Mizero's peephole pass,,,4
+scored_0597,3,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0598,86,konbu17 dataset v10,suffix re-solve,,0
+scored_0599,154,konbu17 dataset v10,suffix re-solve,,0
+scored_0600,3,konbu17 dataset v10,beam portfolio,"width 100, alpha 0.18, leaves 52/56",0
+scored_0601,125,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0602,112,konbu17 dataset v10,graph recombination,,0
+scored_0603,151,konbu17 dataset v10,graph recombination,,0
+scored_0604,128,konbu17 dataset v10,graph recombination,,0
+scored_0605,164,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0606,161,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0607,129,konbu17 dataset v10,graph recombination,,0
+scored_0608,153,konbu17 dataset v10,graph recombination,,0
+scored_0609,151,konbu17 dataset v10,graph recombination,,0
+scored_0610,269,konbu17 dataset v10,graph recombination,,0
+scored_0611,28,konbu17 dataset v10,graph recombination,,0
+scored_0612,260,konbu17 dataset v10,suffix re-solve,,0
+scored_0613,106,our search and Mizero's peephole pass,,,1
+scored_0614,22,konbu17 dataset v10,graph recombination,,0
+scored_0615,118,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0616,146,konbu17 dataset v10,graph recombination,,0
+scored_0617,107,our search and Mizero's peephole pass,,,3
+scored_0618,111,konbu17 dataset v10,graph recombination,,0
+scored_0619,153,konbu17 dataset v10,graph recombination,,0
+scored_0620,36,konbu17 dataset v10,graph recombination,,0
+scored_0621,172,konbu17 dataset v10,graph recombination,,0
+scored_0622,170,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0623,81,our search and Mizero's peephole pass,,,1
+scored_0624,119,our search and Mizero's peephole pass,,,2
+scored_0625,101,our search and Mizero's peephole pass,,,1
+scored_0626,171,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0627,122,konbu17 dataset v10,graph recombination,,0
+scored_0628,210,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0629,158,konbu17 dataset v10,graph recombination,,0
+scored_0630,27,konbu17 dataset v10,public notebook,mizeroluckygall/elf-calc-cost-aware-registers-peephole-pass,0
+scored_0631,139,konbu17 dataset v10,suffix re-solve,,0
+scored_0632,189,konbu17 dataset v10,graph recombination,,0
+scored_0633,166,konbu17 dataset v10,graph recombination,,0
+scored_0634,166,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0635,36,konbu17 dataset v10,graph recombination,,0
+scored_0636,254,konbu17 dataset v10,suffix re-solve,,0
+scored_0637,28,our search and Mizero's peephole pass,,,4
+scored_0638,272,konbu17 dataset v10,suffix re-solve,,0
+scored_0639,121,our search and Mizero's peephole pass,,,3
+scored_0640,210,konbu17 dataset v10,graph recombination,,0
+scored_0641,120,our search and Mizero's peephole pass,,,1
+scored_0642,130,konbu17 dataset v10,graph recombination,,0
+scored_0643,173,konbu17 dataset v10,graph recombination,,0
+scored_0644,146,konbu17 dataset v10,suffix re-solve,,0
+scored_0645,198,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0646,170,konbu17 dataset v10,graph recombination,,0
+scored_0647,212,konbu17 dataset v10,suffix re-solve,,0
+scored_0648,104,our search and Mizero's peephole pass,,,1
+scored_0649,123,konbu17 dataset v10,graph recombination,,0
+scored_0650,28,our search and Mizero's peephole pass,,,4
+scored_0651,163,our search and Mizero's peephole pass,,,1
+scored_0652,104,konbu17 dataset v10,exact program rewrites,,0
+scored_0653,167,our search and Mizero's peephole pass,,,2
+scored_0654,32,our search and Mizero's peephole pass,,,3
+scored_0655,260,konbu17 dataset v10,suffix re-solve,,0
+scored_0656,33,our search and Mizero's peephole pass,,,1
+scored_0657,100,konbu17 dataset v10,graph recombination,,0
+scored_0658,173,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0659,89,konbu17 dataset v10,graph recombination,,0
+scored_0660,174,konbu17 dataset v10,suffix re-solve,,0
+scored_0661,225,konbu17 dataset v10,graph recombination,,0
+scored_0662,170,konbu17 dataset v10,graph recombination,,0
+scored_0663,184,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0664,210,konbu17 dataset v10,graph recombination,,0
+scored_0665,99,konbu17 dataset v10,suffix re-solve,,0
+scored_0666,151,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0667,165,our search and Mizero's peephole pass,,,1
+scored_0668,122,konbu17 dataset v10,suffix re-solve,,0
+scored_0669,136,konbu17 dataset v10,graph recombination,,0
+scored_0670,180,konbu17 dataset v10,graph recombination,,0
+scored_0671,193,konbu17 dataset v10,suffix re-solve,,0
+scored_0672,56,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0673,168,konbu17 dataset v10,graph recombination,,0
+scored_0674,119,our search and Mizero's peephole pass,,,2
+scored_0675,146,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0676,6,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0677,226,konbu17 dataset v10,graph recombination,,0
+scored_0678,163,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0679,119,our search and Mizero's peephole pass,,,1
+scored_0680,196,konbu17 dataset v10,graph recombination,,0
+scored_0681,205,konbu17 dataset v10,suffix re-solve,,0
+scored_0682,264,konbu17 dataset v10,suffix re-solve,,0
+scored_0683,145,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0684,111,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0685,174,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0686,97,our search and Mizero's peephole pass,,,2
+scored_0687,227,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0688,162,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0689,183,our search and Mizero's peephole pass,,,1
+scored_0690,263,our search and Mizero's peephole pass,,,1
+scored_0691,142,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0692,198,konbu17 dataset v10,graph recombination,,0
+scored_0693,148,konbu17 dataset v10,graph recombination,,0
+scored_0694,157,konbu17 dataset v10,graph recombination,,0
+scored_0695,121,konbu17 dataset v10,suffix re-solve,,0
+scored_0696,84,our search and Mizero's peephole pass,,,1
+scored_0697,113,our search and Mizero's peephole pass,,,1
+scored_0698,226,konbu17 dataset v10,graph recombination,,0
+scored_0699,143,konbu17 dataset v10,graph recombination,,0
+scored_0700,171,konbu17 dataset v10,suffix re-solve,,0
+scored_0701,29,konbu17 dataset v10,graph recombination,,0
+scored_0702,209,our search and Mizero's peephole pass,,,1
+scored_0703,171,our search and Mizero's peephole pass,,,1
+scored_0704,130,konbu17 dataset v10,graph recombination,,0
+scored_0705,142,konbu17 dataset v10,graph recombination,,0
+scored_0706,185,konbu17 dataset v10,graph recombination,,0
+scored_0707,96,konbu17 dataset v10,graph recombination,,0
+scored_0708,151,konbu17 dataset v10,graph recombination,,0
+scored_0709,125,konbu17 dataset v10,graph recombination,,0
+scored_0710,122,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0711,21,konbu17 dataset v10,exact program rewrites,,0
+scored_0712,188,konbu17 dataset v10,suffix re-solve,,0
+scored_0713,103,konbu17 dataset v10,graph recombination,,0
+scored_0714,184,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0715,159,konbu17 dataset v10,graph recombination,,0
+scored_0716,122,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0717,126,konbu17 dataset v10,graph recombination,,0
+scored_0718,140,konbu17 dataset v10,graph recombination,,0
+scored_0719,249,konbu17 dataset v10,suffix re-solve,,0
+scored_0720,32,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0721,4,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0722,166,konbu17 dataset v10,graph recombination,,0
+scored_0723,103,konbu17 dataset v10,graph recombination,,0
+scored_0724,165,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0725,221,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0726,148,konbu17 dataset v10,graph recombination,,0
+scored_0727,80,our search and Mizero's peephole pass,,,4
+scored_0728,258,konbu17 dataset v10,suffix re-solve,,0
+scored_0729,277,konbu17 dataset v10,suffix re-solve,,0
+scored_0730,132,our search and Mizero's peephole pass,,,2
+scored_0731,157,konbu17 dataset v10,graph recombination,,0
+scored_0732,125,konbu17 dataset v10,graph recombination,,0
+scored_0733,95,konbu17 dataset v10,suffix re-solve,,0
+scored_0734,148,konbu17 dataset v10,suffix re-solve,,0
+scored_0735,120,our search and Mizero's peephole pass,,,1
+scored_0736,136,konbu17 dataset v10,graph recombination,,0
+scored_0737,116,our search and Mizero's peephole pass,,,2
+scored_0738,124,our search and Mizero's peephole pass,,,1
+scored_0739,151,konbu17 dataset v10,exact program rewrites,,0
+scored_0740,136,konbu17 dataset v10,graph recombination,,0
+scored_0741,137,our search and Mizero's peephole pass,,,1
+scored_0742,182,our search and Mizero's peephole pass,,,1
+scored_0743,110,our search and Mizero's peephole pass,,,1
+scored_0744,278,konbu17 dataset v10,exact program rewrites,,0
+scored_0745,183,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0746,141,our search and Mizero's peephole pass,,,2
+scored_0747,156,konbu17 dataset v10,graph recombination,,0
+scored_0748,231,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0749,98,konbu17 dataset v10,suffix re-solve,,0
+scored_0750,118,our search and Mizero's peephole pass,,,1
+scored_0751,215,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0752,99,konbu17 dataset v10,graph recombination,,0
+scored_0753,99,our search and Mizero's peephole pass,,,1
+scored_0754,170,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0755,107,our search and Mizero's peephole pass,,,3
+scored_0756,154,konbu17 dataset v10,graph recombination,,0
+scored_0757,138,konbu17 dataset v10,suffix re-solve,,0
+scored_0758,111,our search and Mizero's peephole pass,,,1
+scored_0759,200,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0760,115,konbu17 dataset v10,graph recombination,,0
+scored_0761,101,konbu17 dataset v10,suffix re-solve,,0
+scored_0762,274,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0763,94,konbu17 dataset v10,suffix re-solve,,0
+scored_0764,197,konbu17 dataset v10,graph recombination,,0
+scored_0765,186,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0766,210,konbu17 dataset v10,graph recombination,,0
+scored_0767,125,konbu17 dataset v10,suffix re-solve,,0
+scored_0768,129,konbu17 dataset v10,graph recombination,,0
+scored_0769,112,our search and Mizero's peephole pass,,,1
+scored_0770,139,konbu17 dataset v10,graph recombination,,0
+scored_0771,261,konbu17 dataset v10,exact program rewrites,,0
+scored_0772,124,konbu17 dataset v10,graph recombination,,0
+scored_0773,45,konbu17 dataset v10,graph recombination,,0
+scored_0774,275,konbu17 dataset v10,suffix re-solve,,0
+scored_0775,138,our search and Mizero's peephole pass,,,2
+scored_0776,222,konbu17 dataset v10,suffix re-solve,,0
+scored_0777,39,konbu17 dataset v10,graph recombination,,0
+scored_0778,131,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0779,140,our search and Mizero's peephole pass,,,1
+scored_0780,262,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0781,244,konbu17 dataset v10,register re-allocation,,0
+scored_0782,153,konbu17 dataset v10,graph recombination,,0
+scored_0783,116,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0784,223,konbu17 dataset v10,graph recombination,,0
+scored_0785,113,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0786,246,konbu17 dataset v10,suffix re-solve,,0
+scored_0787,108,konbu17 dataset v10,graph recombination,,0
+scored_0788,224,konbu17 dataset v10,suffix re-solve,,0
+scored_0789,170,konbu17 dataset v10,graph recombination,,0
+scored_0790,221,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0791,155,konbu17 dataset v10,graph recombination,,0
+scored_0792,136,our search and Mizero's peephole pass,,,1
+scored_0793,217,konbu17 dataset v10,graph recombination,,0
+scored_0794,159,konbu17 dataset v10,graph recombination,,0
+scored_0795,184,konbu17 dataset v10,graph recombination,,0
+scored_0796,223,konbu17 dataset v10,suffix re-solve,,0
+scored_0797,76,konbu17 dataset v10,graph recombination,,0
+scored_0798,2,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0799,233,konbu17 dataset v10,graph recombination,,0
+scored_0800,80,our search and Mizero's peephole pass,,,1
+scored_0801,106,our search and Mizero's peephole pass,,,1
+scored_0802,185,konbu17 dataset v10,graph recombination,,0
+scored_0803,141,konbu17 dataset v10,graph recombination,,0
+scored_0804,122,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0805,157,konbu17 dataset v10,graph recombination,,0
+scored_0806,95,konbu17 dataset v10,graph recombination,,0
+scored_0807,141,our search and Mizero's peephole pass,,,2
+scored_0808,249,konbu17 dataset v10,suffix re-solve,,0
+scored_0809,138,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0810,31,our search and Mizero's peephole pass,,,1
+scored_0811,90,our search and Mizero's peephole pass,,,1
+scored_0812,107,konbu17 dataset v10,graph recombination,,0
+scored_0813,221,konbu17 dataset v10,suffix re-solve,,0
+scored_0814,165,konbu17 dataset v10,graph recombination,,0
+scored_0815,213,konbu17 dataset v10,graph recombination,,0
+scored_0816,110,our search and Mizero's peephole pass,,,1
+scored_0817,173,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0818,21,our search and Mizero's peephole pass,,,2
+scored_0819,228,konbu17 dataset v10,suffix re-solve,,0
+scored_0820,223,konbu17 dataset v10,graph recombination,,0
+scored_0821,104,our search and Mizero's peephole pass,,,1
+scored_0822,36,konbu17 dataset v10,suffix re-solve,,0
+scored_0823,164,konbu17 dataset v10,graph recombination,,0
+scored_0824,143,konbu17 dataset v10,graph recombination,,0
+scored_0825,124,konbu17 dataset v10,graph recombination,,0
+scored_0826,212,our search and Mizero's peephole pass,,,1
+scored_0827,191,konbu17 dataset v10,exact program rewrites,,0
+scored_0828,36,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0829,172,konbu17 dataset v10,suffix re-solve,,0
+scored_0830,106,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0831,100,konbu17 dataset v10,graph recombination,,0
+scored_0832,180,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0833,131,konbu17 dataset v10,graph recombination,,0
+scored_0834,217,konbu17 dataset v10,suffix re-solve,,0
+scored_0835,116,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0836,184,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0837,230,konbu17 dataset v10,graph recombination,,0
+scored_0838,141,konbu17 dataset v10,graph recombination,,0
+scored_0839,173,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0840,229,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0841,142,our search and Mizero's peephole pass,,,1
+scored_0842,27,konbu17 dataset v10,suffix re-solve,,0
+scored_0843,146,konbu17 dataset v10,suffix re-solve,,0
+scored_0844,255,konbu17 dataset v10,suffix re-solve,,0
+scored_0845,216,konbu17 dataset v10,suffix re-solve,,0
+scored_0846,104,konbu17 dataset v10,graph recombination,,0
+scored_0847,172,our search and Mizero's peephole pass,,,1
+scored_0848,249,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0849,194,konbu17 dataset v10,graph recombination,,0
+scored_0850,177,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0851,27,konbu17 dataset v10,graph recombination,,0
+scored_0852,160,konbu17 dataset v10,graph recombination,,0
+scored_0853,178,konbu17 dataset v10,suffix re-solve,,0
+scored_0854,164,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0855,67,konbu17 dataset v10,suffix re-solve,,0
+scored_0856,215,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0857,221,konbu17 dataset v10,graph recombination,,0
+scored_0858,35,our search and Mizero's peephole pass,,,1
+scored_0859,222,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0860,145,konbu17 dataset v10,suffix re-solve,,0
+scored_0861,160,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0862,135,our search and Mizero's peephole pass,,,1
+scored_0863,35,konbu17 dataset v10,exact search + beam hybrid,,0
+scored_0864,184,konbu17 dataset v10,graph recombination,,0
+scored_0865,232,konbu17 dataset v10,graph recombination,,0
+scored_0866,28,our search and Mizero's peephole pass,,,1
+scored_0867,90,konbu17 dataset v10,suffix re-solve,,0
+scored_0868,31,konbu17 dataset v10,suffix re-solve,,0
+scored_0869,129,konbu17 dataset v10,graph recombination,,0
+scored_0870,217,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0871,115,our search and Mizero's peephole pass,,,1
+scored_0872,112,konbu17 dataset v10,graph recombination,,0
+scored_0873,39,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0874,27,our search and Mizero's peephole pass,,,1
+scored_0875,167,konbu17 dataset v10,suffix re-solve,,0
+scored_0876,200,konbu17 dataset v10,exact program rewrites,,0
+scored_0877,56,our search and Mizero's peephole pass,,,1
+scored_0878,161,konbu17 dataset v10,exact program rewrites,,0
+scored_0879,108,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0880,37,konbu17 dataset v10,suffix re-solve,,0
+scored_0881,91,our search and Mizero's peephole pass,,,1
+scored_0882,25,our search and Mizero's peephole pass,,,1
+scored_0883,7,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0884,111,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0885,164,konbu17 dataset v10,graph recombination,,0
+scored_0886,155,konbu17 dataset v10,graph recombination,,0
+scored_0887,3,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0888,130,konbu17 dataset v10,graph recombination,,0
+scored_0889,113,our search and Mizero's peephole pass,,,1
+scored_0890,95,konbu17 dataset v10,graph recombination,,0
+scored_0891,113,our search and Mizero's peephole pass,,,2
+scored_0892,16,our search and Mizero's peephole pass,,,1
+scored_0893,130,konbu17 dataset v10,graph recombination,,0
+scored_0894,127,konbu17 dataset v10,graph recombination,,0
+scored_0895,126,konbu17 dataset v10,exact program rewrites,,0
+scored_0896,166,our search and Mizero's peephole pass,,,1
+scored_0897,37,konbu17 dataset v10,suffix re-solve,,0
+scored_0898,82,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0899,227,konbu17 dataset v10,graph recombination,,0
+scored_0900,168,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0901,18,konbu17 dataset v10,public notebook + exact rewrites,thisray/beam-search-over-a-two-step-dictionary-174-827,0
+scored_0902,212,our search and Mizero's peephole pass,,,1
+scored_0903,152,konbu17 dataset v10,suffix re-solve,,0
+scored_0904,128,our search and Mizero's peephole pass,,,2
+scored_0905,234,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0906,202,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0907,121,konbu17 dataset v10,graph recombination,,0
+scored_0908,33,konbu17 dataset v10,suffix re-solve,,0
+scored_0909,154,konbu17 dataset v10,graph recombination,,0
+scored_0910,35,konbu17 dataset v10,public notebook + exact rewrites,thisray/beam-search-over-a-two-step-dictionary-174-827,0
+scored_0911,84,konbu17 dataset v10,suffix re-solve,,0
+scored_0912,213,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0913,26,our search and Mizero's peephole pass,,,1
+scored_0914,41,konbu17 dataset v10,suffix re-solve,,0
+scored_0915,193,konbu17 dataset v10,graph recombination,,0
+scored_0916,229,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0917,214,konbu17 dataset v10,suffix re-solve,,0
+scored_0918,215,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0919,146,konbu17 dataset v10,suffix re-solve,,0
+scored_0920,146,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0921,167,our search and Mizero's peephole pass,,,1
+scored_0922,22,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0923,193,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0924,118,our search and Mizero's peephole pass,,,1
+scored_0925,154,konbu17 dataset v10,suffix re-solve,,0
+scored_0926,21,konbu17 dataset v10,exact program rewrites,,0
+scored_0927,141,our search and Mizero's peephole pass,,,2
+scored_0928,33,konbu17 dataset v10,suffix re-solve,,0
+scored_0929,141,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0930,91,our search and Mizero's peephole pass,,,1
+scored_0931,2,konbu17 dataset v10,exact meet-in-the-middle,,0
+scored_0932,230,konbu17 dataset v10,suffix re-solve,,0
+scored_0933,146,konbu17 dataset v10,graph recombination,,0
+scored_0934,143,konbu17 dataset v10,graph recombination,,0
+scored_0935,168,konbu17 dataset v10,graph recombination,,0
+scored_0936,156,konbu17 dataset v10,graph recombination,,0
+scored_0937,26,konbu17 dataset v10,register re-allocation,,0
+scored_0938,132,our search and Mizero's peephole pass,,,1
+scored_0939,236,konbu17 dataset v10,exact program rewrites,,0
+scored_0940,135,konbu17 dataset v10,graph recombination,,0
+scored_0941,235,konbu17 dataset v10,suffix re-solve,,0
+scored_0942,148,our search and Mizero's peephole pass,,,2
+scored_0943,92,konbu17 dataset v10,graph recombination,,0
+scored_0944,221,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0945,31,konbu17 dataset v10,graph recombination,,0
+scored_0946,214,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0947,98,our search and Mizero's peephole pass,,,1
+scored_0948,134,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0949,92,konbu17 dataset v10,suffix re-solve,,0
+scored_0950,127,konbu17 dataset v10,graph recombination,,0
+scored_0951,95,konbu17 dataset v10,graph recombination,,0
+scored_0952,213,our search and Mizero's peephole pass,,,1
+scored_0953,180,konbu17 dataset v10,graph recombination,,0
+scored_0954,80,our search and Mizero's peephole pass,,,1
+scored_0955,84,our search and Mizero's peephole pass,,,4
+scored_0956,227,konbu17 dataset v10,register re-allocation,,0
+scored_0957,30,konbu17 dataset v10,suffix re-solve,,0
+scored_0958,27,konbu17 dataset v10,suffix re-solve,,0
+scored_0959,230,konbu17 dataset v10,graph recombination,,0
+scored_0960,126,our search and Mizero's peephole pass,,,1
+scored_0961,122,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0962,33,konbu17 dataset v10,graph recombination,,0
+scored_0963,128,konbu17 dataset v10,suffix re-solve,,0
+scored_0964,206,konbu17 dataset v10,graph recombination,,0
+scored_0965,203,konbu17 dataset v10,suffix re-solve,,0
+scored_0966,91,our search and Mizero's peephole pass,,,2
+scored_0967,114,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0968,161,konbu17 dataset v10,graph recombination,,0
+scored_0969,150,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0970,234,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0971,18,our search and Mizero's peephole pass,,,1
+scored_0972,128,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0973,113,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0974,231,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0975,120,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0976,122,our search and Mizero's peephole pass,,,2
+scored_0977,167,konbu17 dataset v10,suffix re-solve,,0
+scored_0978,109,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0979,178,"konbu17 dataset, earlier version",,,1
+scored_0980,134,our search and Mizero's peephole pass,,,1
+scored_0981,28,konbu17 dataset v10,exact program rewrites,,0
+scored_0982,273,konbu17 dataset v10,suffix re-solve,,0
+scored_0983,143,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0984,138,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0985,136,konbu17 dataset v10,exact program rewrites,,0
+scored_0986,171,konbu17 dataset v10,suffix re-solve,,0
+scored_0987,130,our search and Mizero's peephole pass,,,1
+scored_0988,150,our search and Mizero's peephole pass,,,1
+scored_0989,83,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0990,180,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0991,174,konbu17 dataset v10,graph recombination,,0
+scored_0992,261,konbu17 dataset v10,suffix re-solve,,0
+scored_0993,222,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0994,156,konbu17 dataset v10,graph recombination,,0
+scored_0995,154,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0996,132,konbu17 dataset v10,wide planning + re-allocation,,0
+scored_0997,129,our search and Mizero's peephole pass,,,1
+scored_0998,206,our search and Mizero's peephole pass,,,1
+scored_0999,112,konbu17 dataset v10,graph recombination,,0
+scored_1000,235,konbu17 dataset v10,wide planning + re-allocation,,0

@@ -1,0 +1,38 @@
+[{"stream_name":"stderr","time":8.13293632,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.133003031,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.133010773,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.133015254,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.846929336,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.846964318,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.846970087,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.846974461,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":17.85147859,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":17.85151461,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 6.33.6 which is incompatible.\n"}
+,{"stream_name":"stderr","time":18.055352455,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":18.055394975,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 6.33.6 which is incompatible.\n"}
+,{"stream_name":"stderr","time":18.055400815,"data":"\n"}
+,{"stream_name":"stderr","time":18.055403873,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":18.055415339,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 6.33.6 which is incompatible.\n"}
+,{"stream_name":"stdout","time":18.245135859,"data":"4 CPUs | ortools 9.15.6755 | input: /kaggle/input\n"}
+,{"stream_name":"stdout","time":20.568854554,"data":"1,000 puzzles · 26,898 targets to build · referee self-test passed\n"}
+,{"stream_name":"stdout","time":64.709547491,"data":"  200/1000  improved puzzles   0  saved    0      36s\n"}
+,{"stream_name":"stdout","time":87.582545493,"data":"  400/1000  improved puzzles   0  saved    0      59s\n"}
+,{"stream_name":"stdout","time":96.472289029,"data":"  600/1000  improved puzzles   1  saved    1      68s\n"}
+,{"stream_name":"stdout","time":104.160580429,"data":"  800/1000  improved puzzles   2  saved    2      75s\n"}
+,{"stream_name":"stdout","time":122.713329986,"data":" 1000/1000  improved puzzles   2  saved    2      94s\n"}
+,{"stream_name":"stdout","time":122.736669026,"data":"plans shorter by 13 values in total; 2 instructions survive register allocation on 2 puzzles · 94s\n"}
+,{"stream_name":"stdout","time":123.164332446,"data":"/kaggle/working/submission.csv · 141,102 instructions · 5.246 per target\n"}
+,{"stream_name":"stderr","time":127.136434333,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":127.136469753,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":127.31162184,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":127.311668413,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":128.253246197,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":128.365001443,"data":"[NbConvertApp] Writing 580718 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":131.510905954,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":132.349730804,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":132.349759916,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":132.35013074,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":132.350329289,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":132.350686349,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":132.350880104,"data":"[NbConvertApp] Writing 458954 bytes to __results__.html\n"}
+]

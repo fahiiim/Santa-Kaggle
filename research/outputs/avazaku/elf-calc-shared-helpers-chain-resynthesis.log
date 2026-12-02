@@ -1,0 +1,34 @@
+[{"stream_name":"stderr","time":8.770353605,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.770413112,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.770419679,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.770423536,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.537011333,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.537059245,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.537065283,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.537069778,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.015635215,"data":"1,000 puzzles\n"}
+,{"stream_name":"stdout","time":13.613042651,"data":"Bikram 141212\n"}
+,{"stream_name":"stdout","time":14.189460185,"data":"Asterios 141308\n"}
+,{"stream_name":"stdout","time":14.488763919,"data":"IceFire 141309\n"}
+,{"stream_name":"stdout","time":81.96988641,"data":"100 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":141.112915632,"data":"200 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":199.251283562,"data":"300 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":259.192606949,"data":"400 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":319.580599532,"data":"500 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":369.043928238,"data":"600 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":425.842715288,"data":"700 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":487.519270316,"data":"800 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":537.479424138,"data":"900 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":589.129142721,"data":"1000 / 1000 puzzles\n"}
+,{"stream_name":"stdout","time":589.999957341,"data":"1,000 programs verified. Total instructions: 141,178.\n"}
+,{"stream_name":"stderr","time":593.604410745,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":593.604449129,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":593.806432017,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":593.806461118,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":594.743877634,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":594.846032374,"data":"[NbConvertApp] Writing 68623 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":598.117652949,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":598.920676581,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":598.92070716,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":598.921066763,"data":"[NbConvertApp] Writing 427697 bytes to __results__.html\n"}
+]
