@@ -1,11 +1,6 @@
 import pandas as pd
 import json
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 df = pd.read_csv('submissions/submission_SOTA_best.csv')
 puzzles_df = pd.read_csv('data/puzzles.csv')
 pm = {r['id']: r for _, r in puzzles_df.iterrows()}

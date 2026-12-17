@@ -2,11 +2,6 @@ import glob
 import json
 import pandas as pd
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 best_df = pd.read_csv('submissions/submission_SOTA_best.csv')
 best = dict(zip(best_df['id'], best_df['program'].apply(lambda x: json.loads(x))))
 initial_score = sum(len(p) for p in best.values())

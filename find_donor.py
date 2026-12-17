@@ -2,11 +2,6 @@ import json
 import glob
 import pandas as pd
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 files = glob.glob('research/**/*.csv', recursive=True) + glob.glob('submissions/*.csv')
 for f in files:
     try:

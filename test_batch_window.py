@@ -4,11 +4,6 @@ import subprocess
 import time
 from src.vm import ElfVM
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 df_sota = pd.read_csv('submissions/submission_SOTA_best.csv')
 puzzles_df = pd.read_csv('data/puzzles.csv')
 

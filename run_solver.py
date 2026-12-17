@@ -11,11 +11,6 @@ from solvers.baseline_solver import BaselineSolver
 from solvers.factor_solver import FactorSolver
 from solvers.optimizer import ProgramOptimizer
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 
 def main():
     parser = argparse.ArgumentParser(description="Run Santa 2026 Solvers")

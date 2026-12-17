@@ -2,11 +2,6 @@ import json
 import subprocess
 import pandas as pd
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 df = pd.read_csv('submissions/submission_SOTA_best.csv')
 p = pd.read_csv('data/puzzles.csv').iloc[0]
 seeds = json.loads(p['starting_values'])

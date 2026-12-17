@@ -5,11 +5,6 @@ import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from src.vm import ElfVM
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 def evaluate_puzzle(args):
     pid, seeds, goals, limit, curr_prog = args
     curr_len = len(curr_prog)

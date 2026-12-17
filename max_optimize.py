@@ -23,11 +23,6 @@ import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 # ── project paths ──────────────────────────────────────────────────────
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "puzzles.csv"

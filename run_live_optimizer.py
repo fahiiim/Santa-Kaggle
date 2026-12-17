@@ -5,11 +5,6 @@ import pandas as pd
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from src.vm import ElfVM
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 def optimize_single(args):
     pid, seeds, goals, limit, orig_prog = args
     curr_len = len(orig_prog)

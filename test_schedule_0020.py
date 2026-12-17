@@ -6,11 +6,6 @@ from collections import defaultdict
 from ortools.sat.python import cp_model
 from src.vm import ElfVM
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 def test_schedule_0020():
     pid = 'scored_0020'
     puzzles_df = pd.read_csv('data/puzzles.csv')

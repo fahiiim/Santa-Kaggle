@@ -12,11 +12,6 @@ from pathlib import Path
 from src.parser import load_puzzles
 from src.vm import ElfVM
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 
 def main():
     parser = argparse.ArgumentParser(description="Merge and Optimize Santa 2026 Submissions")

@@ -17,11 +17,6 @@ import random
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 BASE_DIR = r"C:\Users\Md Fahim Sarker\Desktop\santa-2026"
 GOODPJW_DIR = os.path.join(BASE_DIR, r"research\datasets_new\goodpjw")
 sys.path.insert(0, GOODPJW_DIR)

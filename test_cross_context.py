@@ -5,11 +5,6 @@ import pandas as pd
 from src.vm import ElfVM
 from src.parser import load_puzzles
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 puzzles = load_puzzles('data/puzzles.csv')
 sota_df = pd.read_csv('submissions/submission_SOTA_best.csv')
 sota_best = dict(zip(sota_df['id'], sota_df['program'].apply(lambda x: json.loads(x))))

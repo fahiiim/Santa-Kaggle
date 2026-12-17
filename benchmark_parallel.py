@@ -5,11 +5,6 @@ import pandas as pd
 from concurrent.futures import ProcessPoolExecutor
 from src.vm import ElfVM
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 puzzles = pd.read_csv('data/puzzles.csv').set_index('id')
 sub = pd.read_csv('submissions/submission_SOTA_best.csv').set_index('id')
 exe = 'research/datasets/arsen/source_bundle/solver_v2_static.exe'

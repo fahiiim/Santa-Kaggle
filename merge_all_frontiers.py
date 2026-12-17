@@ -5,11 +5,6 @@ import pandas as pd
 from src.vm import ElfVM
 from src.parser import load_puzzles
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 puzzles = load_puzzles('data/puzzles.csv')
 
 # Start with goodpjw (132,954)

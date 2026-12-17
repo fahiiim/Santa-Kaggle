@@ -3,11 +3,6 @@ import json
 import time
 import pandas as pd
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 puzzles_df = pd.read_csv('data/puzzles.csv')
 p_row = puzzles_df[puzzles_df['id'] == 'scored_0051'].iloc[0]
 seeds = json.loads(p_row['starting_values'])

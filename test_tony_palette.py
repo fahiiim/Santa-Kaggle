@@ -3,11 +3,6 @@ import json
 import pandas as pd
 import sys
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 puzzles_df = pd.read_csv('data/puzzles.csv')
 sota_df = pd.read_csv('submissions/submission_SOTA_best.csv')
 sota_map = dict(zip(sota_df['id'], sota_df['program'].apply(lambda x: len(json.loads(x)))))

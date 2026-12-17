@@ -4,11 +4,6 @@ from ortools.sat.python import cp_model
 from collections import defaultdict
 from time import perf_counter
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 puzzles_df = pd.read_csv('data/puzzles.csv')
 p = puzzles_df[puzzles_df['id'] == 'scored_0001'].iloc[0]
 seeds = tuple(json.loads(p['starting_values']))
